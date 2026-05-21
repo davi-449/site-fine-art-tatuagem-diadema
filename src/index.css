@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 17 17 17;
+  --foreground: 245 245 245;
+  --primary: 212 175 55;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+}
+
+h1, h2, h3, h4 {
+  @apply font-serif;
+}
+
+.gold-gradient {
+  background: linear-gradient(45deg, #D4AF37, #F5D76E);
+}
+
+.text-gold {
+  @apply text-primary;
+}
+
+.bg-gold {
+  @apply bg-primary;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
